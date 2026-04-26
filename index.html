@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Billionaire Confiscator</title>
+  <meta name="description" content="Confiscate billionaire wealth and see what you'd get — but you have to give up their products. A satirical interactive experiment.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💸</text></svg>">
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <h1>
+        The Billionaire Confiscator
+        <span class="subtle">Seize the means of... snacking? streaming? searching?</span>
+      </h1>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-label">Total Seized</div>
+          <div class="stat-value" id="total-confiscated">$0.0B</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Your Payout</div>
+          <div class="stat-value payout" id="your-payout">$0.00</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Billionaires Hit</div>
+          <div class="stat-value" id="billionaires-hit">0 / 0</div>
+        </div>
+      </div>
+    </div>
+    <div class="payout-bar-container">
+      <div class="payout-bar-track">
+        <div class="payout-bar-fill" id="payout-bar-fill">
+          <span class="payout-bar-label" id="payout-bar-label"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="forsworn-section" id="forsworn-section">
+    <div class="forsworn-inner">
+      <div class="forsworn-header">
+        <div class="forsworn-label">Products You Must Forswear</div>
+        <div class="forsworn-count" id="forsworn-count">0</div>
+      </div>
+      <div class="forsworn-logos" id="forsworn-logos"></div>
+    </div>
+  </div>
+
+  <main>
+    <p class="blurb">Win money for yourself by taking your pro-rata share of billionaires' wealth (sorry, just a one-time payment). The catch? <strong>Forswear using their products forever.</strong> Click the billionaires whose wealth you would seize!</p>
+    <div class="controls">
+      <input type="text" class="search-box" id="search" placeholder="Search billionaires, companies, or products...">
+      <button class="sort-btn active" data-sort="worth-desc">Richest first</button>
+      <button class="sort-btn" data-sort="worth-asc">Poorest first</button>
+      <button class="sort-btn" data-sort="name">A → Z</button>
+      <button class="select-all-btn" id="select-all-btn">Seize them all</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <footer>
+    <p>This is a satirical joke website. Net worth figures are approximate and fluctuate daily.</p>
+    <p>No billionaires were harmed in the making of this website. Your payout is split among ~330 million Americans.</p>
+    <p>The point: even confiscating <em>all</em> billionaire wealth gives each person surprisingly little — and you lose the products.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
